@@ -1,0 +1,156 @@
+config:
+  seed: 42
+  dataset:
+    name: adult
+    version: 2
+    expected_rows: 48842
+    expected_columns: 15
+  target: income
+  positive_label: '>50K'
+  split:
+    test_size: 0.3
+  cleaning:
+    missing_token: '?'
+    clip_lower_percentile: 1
+    clip_upper_percentile: 99
+  model:
+    max_iter: 1000
+  audit:
+    sample_size: 50
+  paths:
+    processed_dir: data/processed
+  schema:
+    integer_columns:
+    - age
+    - fnlwgt
+    - education-num
+    - capital-gain
+    - capital-loss
+    - hours-per-week
+    category_columns:
+    - workclass
+    - education
+    - marital-status
+    - occupation
+    - relationship
+    - race
+    - sex
+    - native-country
+    - income
+  ranges:
+    age:
+    - 17
+    - 90
+    hours-per-week:
+    - 1
+    - 99
+    capital-gain:
+    - 0
+    - 99999
+    capital-loss:
+    - 0
+    - 4356
+  allowed_categories:
+    workclass:
+    - Private
+    - Self-emp-not-inc
+    - Self-emp-inc
+    - Federal-gov
+    - Local-gov
+    - State-gov
+    - Without-pay
+    - Never-worked
+    education:
+    - Bachelors
+    - Some-college
+    - 11th
+    - HS-grad
+    - Prof-school
+    - Assoc-acdm
+    - Assoc-voc
+    - 9th
+    - 7th-8th
+    - 12th
+    - Masters
+    - 1st-4th
+    - 10th
+    - Doctorate
+    - 5th-6th
+    - Preschool
+    marital-status:
+    - Married-civ-spouse
+    - Divorced
+    - Never-married
+    - Separated
+    - Widowed
+    - Married-spouse-absent
+    - Married-AF-spouse
+    occupation:
+    - Tech-support
+    - Craft-repair
+    - Other-service
+    - Sales
+    - Exec-managerial
+    - Prof-specialty
+    - Handlers-cleaners
+    - Machine-op-inspct
+    - Adm-clerical
+    - Farming-fishing
+    - Transport-moving
+    - Priv-house-serv
+    - Protective-serv
+    - Armed-Forces
+    relationship:
+    - Wife
+    - Own-child
+    - Husband
+    - Not-in-family
+    - Other-relative
+    - Unmarried
+    race:
+    - White
+    - Asian-Pac-Islander
+    - Amer-Indian-Eskimo
+    - Other
+    - Black
+    sex:
+    - Female
+    - Male
+    income:
+    - <=50K
+    - '>50K'
+environment:
+  python: 3.11.8
+  numpy: 1.26.4
+  pandas: 2.2.2
+  scikit-learn: 1.5.0
+  PyYAML: 6.0.3
+ingestion:
+  rows: 48842
+  columns: 15
+processed_dataset:
+  train_file: data/processed/adult_train.csv
+  train_rows: 34161
+  train_sha256: c991e74ae76b44db6cb1cc9b5c40fa7c6ea71e180e39d3973ff1a92e8d812731
+  test_file: data/processed/adult_test.csv
+  test_rows: 14653
+  test_sha256: b415bade009d21e937a4250b10ef60b6563b00bee713ab34c84801e5278a7c7b
+  columns:
+  - age
+  - fnlwgt
+  - education-num
+  - capital-gain
+  - capital-loss
+  - hours-per-week
+  - workclass
+  - education
+  - marital-status
+  - occupation
+  - relationship
+  - race
+  - sex
+  - native-country
+  - income
+  - capital_net
+  - hours_per_age
+  combined_sha256: 0836b965fa43a79a9738bdb912c5ed54ff3af58e4f7370801f30898b649eca3c

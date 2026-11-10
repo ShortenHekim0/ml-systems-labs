@@ -1,0 +1,8 @@
+check,rows_affected_all_rows,rows_affected_sample_50
+education and education-num do not match,0,0
+relationship Husband but sex Female,1,0
+relationship Wife but sex Male,3,0
+age outside 17-90,0,0
+hours-per-week outside 1-99,0,0
+capital-gain and capital-loss both above 0 (suspicious),0,0
+fnlwgt not positive,0,0

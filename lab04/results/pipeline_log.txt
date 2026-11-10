@@ -1,0 +1,12 @@
+INFO INGESTION: row count = 48842, column count = 15
+INFO INGESTION: matches expected (48842 rows, 15 columns)
+INFO VALIDATION: 29 checks run, 0 violations (excluding duplicates), 0 rows dropped
+INFO SPLIT: train=34189 test=14653 (stratified on income, before cleaning)
+INFO CLEANING: exact duplicates dropped from train only = 28, test rows untouched = 14653
+INFO BASELINE: without derived features -> accuracy=0.8542 f1=0.6610
+INFO BASELINE: with capital_net -> accuracy=0.8540 f1=0.6604
+INFO BASELINE: with hours_per_age -> accuracy=0.8575 f1=0.6689
+INFO BASELINE: with both -> accuracy=0.8577 f1=0.6694
+INFO LABEL AUDIT: {'rows_total': 48842, 'rows_sharing_features_with_another_row': 111, 'conflicting_feature_groups': 5, 'rows_in_conflicting_groups': 10}
+INFO PROCESSED SHA256 (train+test combined): 0836b965fa43a79a9738bdb912c5ed54ff3af58e4f7370801f30898b649eca3c
+INFO DONE. Results are in lab04/results (see summary.md and run_manifest.yaml)

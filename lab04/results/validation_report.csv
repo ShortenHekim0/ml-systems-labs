@@ -1,0 +1,30 @@
+check,column,rule,violations,detail
+schema,(all),all 15 columns present,0,none
+type,age,integer valued,0,dtype=int64
+type,fnlwgt,integer valued,0,dtype=int64
+type,education-num,integer valued,0,dtype=int64
+type,capital-gain,integer valued,0,dtype=int64
+type,capital-loss,integer valued,0,dtype=int64
+type,hours-per-week,integer valued,0,dtype=int64
+type,workclass,category,0,"dtype=category, levels=8"
+allowed categories,workclass,value in allowed list or '?',0,none
+type,education,category,0,"dtype=category, levels=16"
+allowed categories,education,value in allowed list or '?',0,none
+type,marital-status,category,0,"dtype=category, levels=7"
+allowed categories,marital-status,value in allowed list or '?',0,none
+type,occupation,category,0,"dtype=category, levels=14"
+allowed categories,occupation,value in allowed list or '?',0,none
+type,relationship,category,0,"dtype=category, levels=6"
+allowed categories,relationship,value in allowed list or '?',0,none
+type,race,category,0,"dtype=category, levels=5"
+allowed categories,race,value in allowed list or '?',0,none
+type,sex,category,0,"dtype=category, levels=2"
+allowed categories,sex,value in allowed list or '?',0,none
+type,native-country,category,0,"dtype=category, levels=41"
+type,income,category,0,"dtype=category, levels=2"
+allowed categories,income,value in allowed list or '?',0,none
+range,age,17 to 90,0,"observed min=17, max=90"
+range,hours-per-week,1 to 99,0,"observed min=1, max=99"
+range,capital-gain,0 to 99999,0,"observed min=0, max=99999"
+range,capital-loss,0 to 4356,0,"observed min=0, max=4356"
+duplicates,(all),"exact duplicate rows (reported, not dropped here)",52,kept in validation step

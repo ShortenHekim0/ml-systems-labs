@@ -1,0 +1,16 @@
+column,nan_count,question_mark_count,missing_total,missing_pct
+age,0,0,0,0.0
+workclass,2799,0,2799,5.731
+fnlwgt,0,0,0,0.0
+education,0,0,0,0.0
+education-num,0,0,0,0.0
+marital-status,0,0,0,0.0
+occupation,2809,0,2809,5.751
+relationship,0,0,0,0.0
+race,0,0,0,0.0
+sex,0,0,0,0.0
+capital-gain,0,0,0,0.0
+capital-loss,0,0,0,0.0
+hours-per-week,0,0,0,0.0
+native-country,857,0,857,1.755
+income,0,0,0,0.0
