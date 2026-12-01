@@ -1,0 +1,3 @@
+variant,test_accuracy,size_kb,latency_batch1_ms,latency_batch128_ms,backend
+baseline_fp32,0.9224,3899.8,2.2556,98.6383,fbgemm
+baseline_dynamic_int8,0.9216,1251.0,2.6523,104.7151,fbgemm

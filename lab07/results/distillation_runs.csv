@@ -1,0 +1,7 @@
+model,seed,uses_teacher,params,val_accuracy,test_accuracy
+student_plain,42,False,98834,0.9134,0.9068
+student_distilled,42,True,98834,0.9158,0.9088
+student_plain,43,False,98834,0.9106,0.9037
+student_distilled,43,True,98834,0.9146,0.9086
+student_plain,44,False,98834,0.9146,0.9091
+student_distilled,44,True,98834,0.9138,0.9064

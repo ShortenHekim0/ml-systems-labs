@@ -1,0 +1,10 @@
+variant,test_accuracy,size_kb,latency_batch1_ms,latency_batch128_ms,backend
+baseline,0.9224,3899.8,0.6798,34.5228,fbgemm
+pruned,0.9277,3899.8,0.6872,34.8522,fbgemm
+distilled,0.9088,389.6,0.3953,15.3736,fbgemm
+dynamic_quant,0.9216,1251.0,0.8643,38.4378,fbgemm
+static_quant,0.9224,990.6,0.5746,11.3954,fbgemm
+pruned+dynamic,0.9273,1251.0,0.8639,37.2822,fbgemm
+pruned+static,0.9274,990.6,0.6335,11.506,fbgemm
+distilled+dynamic,0.91,169.8,0.6189,17.7384,fbgemm
+distilled+static,0.9075,108.7,0.6564,7.1605,fbgemm

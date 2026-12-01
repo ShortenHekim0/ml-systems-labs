@@ -1,0 +1,26 @@
+{
+  "torch": "2.15.0+cpu",
+  "python": "3.11.8",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "data": {
+    "n_train": 300,
+    "n_test": 100,
+    "seed": 0
+  },
+  "hyper": {
+    "epochs": 200,
+    "lr": 0.1,
+    "runs": 5
+  },
+  "pytorch": {
+    "train_median_s": 0.09046289999969304,
+    "train": {
+      "bce": 0.30639156699180603,
+      "accuracy": 0.8633333444595337
+    },
+    "test": {
+      "bce": 0.29994910955429077,
+      "accuracy": 0.8999999761581421
+    }
+  }
+}

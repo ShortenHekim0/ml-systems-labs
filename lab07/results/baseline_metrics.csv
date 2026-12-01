@@ -1,0 +1,2 @@
+model,params,epochs,val_accuracy,test_accuracy
+baseline,997434,10,0.93,0.9224

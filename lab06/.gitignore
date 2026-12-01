@@ -1,0 +1,8 @@
+data/
+mlruns/
+mlflow.db
+checkpoints*/
+results_smoke/
+results_subset*/
+__pycache__/
+*.pyc

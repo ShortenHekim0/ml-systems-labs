@@ -1,0 +1,15 @@
+method,level,weight_sparsity,params,acc_before_finetune,acc_after_finetune
+none (control),0,0.0,997434,0.9224,0.9276
+global,0.25,0.25,997434,0.9221,0.9271
+global,0.5,0.5,997434,0.9225,0.9285
+global,0.75,0.75,997434,0.9198,0.932
+global,0.9,0.9,997434,0.86,0.9277
+global,0.95,0.95,997434,0.6267,0.9261
+layerwise,0.25,0.25,997434,0.914,0.9289
+layerwise,0.5,0.5,997434,0.8432,0.9301
+layerwise,0.75,0.75,997434,0.4895,0.9198
+layerwise,0.9,0.9,997434,0.152,0.8889
+layerwise,0.95,0.95,997434,0.1565,0.8541
+structured,10% filters,0.109,888665,0.9177,0.9268
+structured,25% filters,0.2669,731194,0.8833,0.922
+structured,50% filters,0.5223,476474,0.7961,0.9212

@@ -1,0 +1,78 @@
+{
+  "torch": "2.15.0+cpu",
+  "python": "3.11.8",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "threads": 4,
+  "runs": 5,
+  "warmup": 3,
+  "eager_vs_fast": {
+    "backend": "torch.jit.trace (torch.compile failed: InductorError: InvalidCxxCompiler: Compiler: cl is not found.)",
+    "first_call_s": 0.20858120001503266,
+    "input": {
+      "shape": [
+        4096,
+        2
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        2,
+        1
+      ],
+      "is_contiguous": true
+    },
+    "output": {
+      "shape": [
+        4096,
+        1
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        1,
+        1
+      ],
+      "is_contiguous": true
+    },
+    "eager_median_s": 0.0003476999991107732,
+    "fast_median_s": 0.0003346000157762319,
+    "speedup_eager_over_fast": 1.0391511736906256,
+    "max_abs_output_diff": 0.0,
+    "graph_file": "model_graph_fx.txt"
+  },
+  "non_contiguous": {
+    "elementwise_mul_add": {
+      "contiguous_median_s": 0.004336299985880032,
+      "non_contiguous_median_s": 0.004574400023557246,
+      "ratio_nc_over_c": 1.054908571467039
+    },
+    "sum_dim1": {
+      "contiguous_median_s": 0.0004957999917678535,
+      "non_contiguous_median_s": 0.002050199982477352,
+      "ratio_nc_over_c": 4.135135168451776
+    },
+    "copy_noncontiguous_to_contiguous_s": 0.008786099991993979,
+    "input_contiguous": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        2048,
+        1
+      ],
+      "is_contiguous": true
+    },
+    "input_non_contiguous": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "dtype": "torch.float32",
+      "stride": [
+        1,
+        2048
+      ],
+      "is_contiguous": false
+    }
+  }
+}

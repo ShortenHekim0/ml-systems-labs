@@ -1,0 +1,8 @@
+# Install the CPU build of torch first (no GPU needed):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Then:
+#   pip install -r requirements.txt
+torch
+numpy
+scikit-learn
+matplotlib

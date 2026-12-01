@@ -1,0 +1,45 @@
+# Single source of truth for one training run (Lab 6, item 1).
+# NOTE: write floats with a decimal point (0.0005, not 5e-4): PyYAML reads 5e-4 as a string.
+seed: 42
+device: auto            # auto | cpu | cuda
+
+data:
+  dataset: cifar100     # cifar100 | fake (fake = tiny random data, only for smoke tests)
+  root: ./data
+  val_size: 5000        # held out from the 50,000 training images
+  subset: null          # null = all training images; e.g. 10000 for quick CPU runs
+  batch_size: 128
+  num_workers: 2
+
+model:
+  name: small_cnn       # swap in your Lab 3 model in common.build_model()
+  num_classes: 100
+  width: 64
+  dropout: 0.3
+
+train:
+  epochs: 10
+  accum_steps: 1        # gradient accumulation: effective batch = batch_size * accum_steps
+
+optim:
+  name: sgd             # sgd | adam
+  lr: 0.05
+  momentum: 0.9         # sgd only
+  weight_decay: 0.0005
+
+sched:
+  name: cosine          # none | step | cosine | plateau
+  step_size: 4          # StepLR
+  gamma: 0.1            # StepLR
+  factor: 0.5           # ReduceLROnPlateau
+  patience: 1           # ReduceLROnPlateau
+
+checkpoint:
+  dir: checkpoints
+
+output:
+  dir: results
+
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: lab06

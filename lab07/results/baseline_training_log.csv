@@ -1,0 +1,11 @@
+model,epoch,train_loss,val_accuracy
+baseline,1,0.4498,0.8758
+baseline,2,0.2774,0.9036
+baseline,3,0.2321,0.9138
+baseline,4,0.1989,0.9136
+baseline,5,0.1754,0.9206
+baseline,6,0.1529,0.9224
+baseline,7,0.1329,0.9312
+baseline,8,0.1105,0.929
+baseline,9,0.0949,0.9246
+baseline,10,0.077,0.93

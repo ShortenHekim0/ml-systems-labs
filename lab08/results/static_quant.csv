@@ -1,0 +1,3 @@
+variant,test_accuracy,size_kb,latency_batch1_ms,latency_batch128_ms,backend,calibration_images
+baseline_fp32,0.9224,3899.8,0.6884,34.7809,fbgemm,500
+baseline_static_int8,0.9224,990.6,0.6214,10.3506,fbgemm,500

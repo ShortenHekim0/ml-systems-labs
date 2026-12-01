@@ -1,0 +1,15 @@
+{
+ "steps": 350,
+ "profiler_s": {
+  "data_loading": 0.260453,
+  "forward": 52.840769,
+  "backward": 62.226789,
+  "optimizer_step": 0.794489
+ },
+ "wall_s": {
+  "data_loading": 0.2674779010703787,
+  "forward": 52.85021949943621,
+  "backward": 62.24101429921575,
+  "optimizer_step": 0.8049019011668861
+ }
+}

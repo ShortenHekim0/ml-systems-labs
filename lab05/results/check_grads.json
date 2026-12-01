@@ -1,0 +1,35 @@
+{
+  "torch": "2.15.0+cpu",
+  "python": "3.11.8",
+  "inputs": {
+    "a": 2.0,
+    "b": -3.0,
+    "c": 1.5
+  },
+  "forward": {
+    "pytorch": 20.25,
+    "numerical": 20.25
+  },
+  "grads": {
+    "pytorch": [
+      27.0,
+      -18.0,
+      -9.0
+    ],
+    "numerical": [
+      27.00000000110947,
+      -18.000000002516003,
+      -9.000000000369823
+    ],
+    "analytic": [
+      27.0,
+      -18.0,
+      -9.0
+    ]
+  },
+  "max_abs_diff": {
+    "pytorch_vs_numerical": 2.5160034056170844e-09,
+    "pytorch_vs_analytic": 0.0
+  },
+  "tolerance": 1e-06
+}
